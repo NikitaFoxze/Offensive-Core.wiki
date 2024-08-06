@@ -4,6 +4,5 @@ Offensive-Core - это большой проект сочетающий в се
 Проект не является какой-либо модификацией других игровых режимов. Написан и продуман полностью с нуля.
 
 # Помощь
-- Режимы
-- Режим TDM
-- Система администрации
+- [Режимы](https://github.com/NikitaFoxze/Offensive-Core/wiki/Режимы)
+- [Режим TDM](https://github.com/NikitaFoxze/Offensive-Core/wiki/Режим-TDM)
