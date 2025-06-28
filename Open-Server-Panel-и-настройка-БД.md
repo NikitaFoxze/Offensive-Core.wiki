@@ -28,6 +28,7 @@
 ![](https://github.com/NikitaFoxze/Offensive-Core/blob/main/media/Open%20Server%20Panel/OpenServerPanel2.png)
 ![](https://github.com/NikitaFoxze/Offensive-Core/blob/main/media/Open%20Server%20Panel/OpenServerPanel3.png)
 
+____
 После завершения установки перезагрузите компьютер. Откройте программу и завершите её работу на рабочем столе. Для этого кликните правой кнопкой мыши на значок в правом нижнем углу экрана.
 
 Добавление **phpMyAdmin** в **OSPanel**:
