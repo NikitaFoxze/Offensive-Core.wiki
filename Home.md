@@ -1,7 +1,7 @@
 # Offensive-Core
-Здесь вы найдете всю необходимую документацию по Offensive-Core.
-
 **Данное Wiki написано начиная только с версии v2.0!**
+
+Здесь вы найдете всю необходимую документацию по Offensive-Core.
 
 # Ядро
 - [database](https://github.com/NikitaFoxze/Offensive-Core/wiki/Режимы)
