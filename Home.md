@@ -6,8 +6,7 @@
 - Для игры на сервере найдите и скачайте игру **GTA SA v1.0**, если её нет.
 - Установите [лаунчер](https://github.com/openmultiplayer/launcher/releases) от open.mp для входа на сервер.
 - Скачайте последней версии сам omp [сервер](https://github.com/NikitaFoxze/Offensive-Core/releases).
-- Установите [Open Server Panel](https://ospanel.io/) или альтернативу для базы данных **MySQL**, далее настройте в файле сервера qawno>include>sources>core>database>database_head.inc макросы MYSQL_HOST, MYSQL_USER и т.д. под себя для подключения к базе данных.
-- Дальше в папке сервера запустите файл **omp-server.exe** и откройте скачанный лаунчер, добавьте новый сервер в нём с IP **localhost:7777** и можете заходить на сервер!
+- Установка [Open Server Panel](https://github.com/NikitaFoxze/Offensive-Core/wiki/Open-Server-Panel)
 - Полезные команды: /admintest - выдать себе админку, /modes - настройки режимов.
 
 # Ядро
