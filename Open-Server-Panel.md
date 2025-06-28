@@ -26,5 +26,6 @@
 Дальше ниже в модулях оставьте некоторые пункты в **Apache & PHP** и **MySQL**, остальные модули можете полностью отключить.
 
 ![](https://github.com/NikitaFoxze/Offensive-Core/blob/main/media/Open%20Server%20Panel/OpenServerPanel2.png)
-![](https://github.com/NikitaFoxze/Offensive-Core/blob/main/media/Open%20Server%20Panel/OpenServerPanel3.png?raw=true)
+![](https://github.com/NikitaFoxze/Offensive-Core/blob/main/media/Open%20Server%20Panel/OpenServerPanel3.png)
 
+После завершения установки перезагрузите компьютер. Откройте программу и завершите её работу на рабочем столе. Для этого кликните правой кнопкой мыши на значок в правом нижнем углу экрана.
