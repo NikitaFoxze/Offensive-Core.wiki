@@ -5,7 +5,7 @@
 
 # Быстрый старт
 - Для игры на сервере найдите и скачайте игру GTA SA v1.0
-- Установка OpenServerPanel или альтернативу для базы данных MySQL
+- Установите OpenServerPanel или альтернативу для базы данных MySQL
 
 # Ядро
 - [database](https://github.com/NikitaFoxze/Offensive-Core/wiki/Режимы)
