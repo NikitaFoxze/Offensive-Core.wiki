@@ -5,8 +5,8 @@
 
 # Быстрый старт
 - Для игры на сервере найдите и скачайте игру **GTA SA v1.0**
-- Скачайте и установите [Open Server Panel](https://ospanel.io/) или альтернативу для базы данных **MySQL**
-- Скачайте и установите [Лаунчер](https://github.com/openmultiplayer/launcher/releases) от open.mp
+- Установите [Open Server Panel](https://ospanel.io/) или альтернативу для базы данных **MySQL**
+- Установите [Лаунчер](https://github.com/openmultiplayer/launcher/releases) от open.mp
 
 # Ядро
 - [database](https://github.com/NikitaFoxze/Offensive-Core/wiki/Режимы)
