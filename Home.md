@@ -3,10 +3,10 @@
 Здесь вы найдете всю необходимую документацию по Offensive-Core.
 
 # Быстрый старт
-- Для игры на сервере найдите и скачайте игру **GTA SA v1.0**
-- Установите [Лаунчер](https://github.com/openmultiplayer/launcher/releases) от open.mp для входа на сервер
-- Установите [Open Server Panel](https://ospanel.io/) или альтернативу для базы данных **MySQL**,
-вцй
+- Для игры на сервере найдите и скачайте игру **GTA SA v1.0**, если её нет.
+- Установите [лаунчер](https://github.com/openmultiplayer/launcher/releases) от open.mp для входа на сервер.
+- Скачайте [сервер](https://github.com/NikitaFoxze/Offensive-Core/releases).
+- Установите [Open Server Panel](https://ospanel.io/) или альтернативу для базы данных **MySQL**, далее настройте в файле qawno>include>sources>core>database>database_head.inc макросы MYSQL_HOST, MYSQL_USER и т.д. под себя для подключения к базе данных.
 
 # Ядро
 - [database](https://github.com/NikitaFoxze/Offensive-Core/wiki/Режимы)
