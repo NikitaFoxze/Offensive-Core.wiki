@@ -9,7 +9,7 @@
 - [Установка Open Server Panel и настройка БД](https://github.com/NikitaFoxze/Offensive-Core/wiki/Open-Server-Panel-и-настройка-БД)
 - После установки всего необходимого осталось лишь в папке сервера запустить файл **omp-server.exe** и в лаунчере добавить новый сервер с IP **localhost:7777**.
 
-:white_check_mark: Теперь сервер полностью готов к работе!
+:white_check_mark: Теперь сервер и вы полностью готовы к работе!
 
 # Ядро
 - [database](https://github.com/NikitaFoxze/Offensive-Core/wiki/Режимы)
