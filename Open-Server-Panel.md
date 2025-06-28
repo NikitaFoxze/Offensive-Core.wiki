@@ -19,3 +19,10 @@
 - Устанавливаем.
 
 Необходимые компоненты для настройки:
+Вы можете установить все компоненты, но это 16 гб с лишним, нам надо сократить до 4 гб с копейкой. Я сильно в этом не разбираюсь, поэтому некоторые компоненты оставил в первых трёх пунктах.
+[](https://github.com/NikitaFoxze/Offensive-Core/blob/main/media/Open%20Server%20Panel/OpenServerPanel1.png)
+
+Дальше в модулях оставьте некоторые пункты в **Apache & PHP** и **MySQL**, остальные модули можете полностью отключить.
+[](https://github.com/NikitaFoxze/Offensive-Core/blob/main/media/Open%20Server%20Panel/OpenServerPanel2.png)
+[](https://github.com/NikitaFoxze/Offensive-Core/blob/main/media/Open%20Server%20Panel/OpenServerPanel3.png)
+
