@@ -7,7 +7,9 @@
 - Установите [лаунчер](https://github.com/openmultiplayer/launcher/releases) от open.mp для входа на сервер.
 - Скачайте последней версии сам omp [сервер](https://github.com/NikitaFoxze/Offensive-Core/releases).
 - [Установка Open Server Panel](https://github.com/NikitaFoxze/Offensive-Core/wiki/Open-Server-Panel)
-- Полезные команды: /admintest - выдать себе админку, /modes - настройки режимов.
+- Полезные команды:
+--/admintest - выдать себе админку
+--/modes - настройки режимов.
 
 # Ядро
 - [database](https://github.com/NikitaFoxze/Offensive-Core/wiki/Режимы)
