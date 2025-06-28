@@ -76,4 +76,5 @@ ____
 
 ![](https://github.com/NikitaFoxze/Offensive-Core/blob/main/media/Open%20Server%20Panel/OpenServerPanel5.png)
 
+____
 :white_check_mark: Настройка базы данных завершена!
