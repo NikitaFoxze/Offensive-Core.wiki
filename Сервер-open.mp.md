@@ -11,6 +11,6 @@
 В рамках адаптации проекта под **open.mp** были использованы все совместимые компоненты и плагины. В итоге проект был переписан под **open.mp**, в том смысле, что используются новые теги, функции и т.д.
 
 # Полезные ссылки
-Сайт: https://open.mp/docs
-Новые функции: https://open.mp/docs/server/omp-functions
-Новый config.json: https://open.mp/docs/server/config.json
+- Сайт: https://open.mp/docs
+- Новые функции: https://open.mp/docs/server/omp-functions
+- Новый config.json: https://open.mp/docs/server/config.json
