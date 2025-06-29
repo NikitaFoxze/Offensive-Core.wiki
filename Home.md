@@ -13,7 +13,7 @@
 
 # Справка
 - [Архитектура](https://github.com/NikitaFoxze/Offensive-Core/wiki/Архитектура)
-
+- [Сервер open.mp](https://github.com/NikitaFoxze/Offensive-Core/wiki/Сервер-open.mp)
 # Ядро
 - [database](https://github.com/NikitaFoxze/Offensive-Core/wiki/Режимы)
 - [configs](https://github.com/NikitaFoxze/Offensive-Core/wiki/Режимы)
