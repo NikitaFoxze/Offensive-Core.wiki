@@ -13,8 +13,8 @@
 :white_check_mark: Теперь сервер и вы полностью готовы к работе!
 
 # Справка
-- [Архитектура](https://github.com/NikitaFoxze/Offensive-Core/wiki/Архитектура)
 - [Советы](https://github.com/NikitaFoxze/Offensive-Core/wiki/Советы)
+- [Архитектура](https://github.com/NikitaFoxze/Offensive-Core/wiki/Архитектура)
 - [Сервер open.mp](https://github.com/NikitaFoxze/Offensive-Core/wiki/Сервер-open.mp)
 
 # Ядро
