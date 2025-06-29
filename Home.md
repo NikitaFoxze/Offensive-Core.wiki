@@ -3,7 +3,7 @@
 
 Здесь вы найдете всю необходимую документацию по **Offensive-Core**.
 
-# :triangular_flag_on_post: Быстрый старт (Windows)
+# 🚩 Быстрый старт (Windows)
 - Для игры на сервере найдите и скачайте игру [`GTA SA v1.0`](https://drive.google.com/drive/folders/19X-Mg2P3IUIeSnd9Iuv0n1Amg-ORXxlp?usp=sharing), если её нет
 - Скачайте и установите в папку с игрой [`русификатор`](https://drive.google.com/drive/folders/1aRN2nrYc9M0MR37p6BNItPJs6s7qghNF?usp=sharing)
 - Установите [`лаунчер`](https://github.com/openmultiplayer/launcher/releases) от open.mp для входа на сервер
@@ -13,7 +13,7 @@
 
 :white_check_mark: Теперь сервер и вы полностью готовы к работе!
 
-# :notebook_with_decorative_cover: Справка
+# 📔 Справка
 - [Советы](https://github.com/NikitaFoxze/Offensive-Core/wiki/Советы)
 - [Архитектура](https://github.com/NikitaFoxze/Offensive-Core/wiki/Архитектура)
 - [Сервер open.mp](https://github.com/NikitaFoxze/Offensive-Core/wiki/Сервер-open.mp)
