@@ -13,7 +13,7 @@
 
 :white_check_mark: Теперь сервер и вы полностью готовы к работе!
 
-# :notebook: Справка
+# :blue_book: Справка
 - [Советы](https://github.com/NikitaFoxze/Offensive-Core/wiki/Советы)
 - [Архитектура](https://github.com/NikitaFoxze/Offensive-Core/wiki/Архитектура)
 - [Сервер open.mp](https://github.com/NikitaFoxze/Offensive-Core/wiki/Сервер-open.mp)
