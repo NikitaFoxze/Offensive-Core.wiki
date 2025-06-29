@@ -1,7 +1,6 @@
 > [!TIP]
 > Данное Wiki написано начиная с версии сервера v2.0!
-
-Здесь вы найдете всю необходимую документацию по **Offensive-Core**.
+> Здесь вы найдете всю необходимую документацию по **Offensive-Core**.
 
 # Быстрый старт (Windows)
 - Для игры на сервере найдите и скачайте игру [GTA SA v1.0](https://drive.google.com/drive/folders/19X-Mg2P3IUIeSnd9Iuv0n1Amg-ORXxlp?usp=sharing), если её нет
