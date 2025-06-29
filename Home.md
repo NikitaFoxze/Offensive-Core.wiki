@@ -7,12 +7,13 @@
 - Установите [лаунчер](https://github.com/openmultiplayer/launcher/releases) от open.mp для входа на сервер
 - Скачайте последней версии сервер [Offensive-Core](https://github.com/NikitaFoxze/Offensive-Core/releases)
 - [Установка Open Server Panel и настройка БД](https://github.com/NikitaFoxze/Offensive-Core/wiki/Open-Server-Panel-и-настройка-БД)
-- После установки всего необходимого осталось лишь в папке сервера запустить файл **omp-server.exe** и в лаунчере добавить новый сервер с IP **localhost:7777**.
+- После установки всего необходимого осталось лишь в папке сервера запустить файл **omp-server.exe** и в лаунчере добавить новый сервер с IP **localhost:7777**
 
 :white_check_mark: Теперь сервер и вы полностью готовы к работе!
 
 # Справка
 - [Архитектура](https://github.com/NikitaFoxze/Offensive-Core/wiki/Архитектура)
+- [Советы](https://github.com/NikitaFoxze/Offensive-Core/wiki/Советы)
 - [Сервер open.mp](https://github.com/NikitaFoxze/Offensive-Core/wiki/Сервер-open.mp)
 
 # Ядро
