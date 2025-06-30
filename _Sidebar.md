@@ -1,4 +1,6 @@
 * [Home](https://github.com/NikitaFoxze/Offensive-Core/wiki)
+  * [Быстрый старт](https://github.com/NikitaFoxze/Offensive-Core/wiki#-быстрый-старт-windows)
+  * [Справка](https://github.com/NikitaFoxze/Offensive-Core/wiki#-справка)
 * [Функции](https://github.com/NikitaFoxze/Offensive-Core/Функции)
   * [Ядро](https://github.com/NikitaFoxze/Offensive-Core/Функции-ядра)
   * [Админ](https://github.com/NikitaFoxze/Offensive-Core/Функции-админа)
