@@ -16,6 +16,7 @@
 # 📔 Справка
 - [Советы](https://github.com/NikitaFoxze/Offensive-Core/wiki/Советы)
 - [Архитектура](https://github.com/NikitaFoxze/Offensive-Core/wiki/Архитектура)
+- [Функции](https://github.com/NikitaFoxze/Offensive-Core/wiki/Функции)
 - [Сервер open.mp](https://github.com/NikitaFoxze/Offensive-Core/wiki/Сервер-open.mp)
 
 # 🔧 Зависимости
