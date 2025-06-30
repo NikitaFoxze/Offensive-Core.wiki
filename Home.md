@@ -30,6 +30,7 @@
 - [Pawn.Regex v1.2.3-omp](https://github.com/katursis/Pawn.Regex)
 - [rustext v2.0.10](https://github.com/ziggi/rustext)
 - [CrashDetect v4.22](https://github.com/Y-Less/samp-plugin-crashdetect)
+- [Bcrypt v2.2.3](https://github.com/lassir/bcrypt-samp)
 
 Файлы:
 - [weapon-config](https://github.com/oscar-broman/samp-weapon-config)
