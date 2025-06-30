@@ -1,1 +1,1 @@
-Home
+* [Home](https://github.com/NikitaFoxze/Offensive-Core/wiki)
