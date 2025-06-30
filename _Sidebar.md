@@ -4,7 +4,7 @@
   * [Справка](https://github.com/NikitaFoxze/Offensive-Core/wiki#-справка)
   * [Зависимости](https://github.com/NikitaFoxze/Offensive-Core/wiki#-зависимости)
 * [Функции](https://github.com/NikitaFoxze/Offensive-Core/Функции)
-  * [Ядро](https://github.com/NikitaFoxze/Offensive-Core/Функции-ядра)
+  * [Ядро](https://github.com/NikitaFoxze/Offensive-Core/wiki/Функции-ядра)
   * [Админ](https://github.com/NikitaFoxze/Offensive-Core/Функции-админа)
   * [Транспорт](https://github.com/NikitaFoxze/Offensive-Core/Функции-транспорта)
   * [Игрок](https://github.com/NikitaFoxze/Offensive-Core/Функции-игрока)
