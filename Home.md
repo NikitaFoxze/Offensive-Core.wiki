@@ -19,6 +19,8 @@
 - [Сервер open.mp](https://github.com/NikitaFoxze/Offensive-Core/wiki/Сервер-open.mp)
 
 # ♻️ Зависимости
+Проект использует несколько популярных плагинов и файлов для улучшенной работы с кодом и их возможностями.
+
 Плагины:
 - [sscanf v2.13.8](https://github.com/Y-Less/sscanf)
 - [streamer v2.9.6](https://github.com/samp-incognito/samp-streamer-plugin)
