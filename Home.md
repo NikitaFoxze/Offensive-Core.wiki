@@ -18,7 +18,7 @@
 - [Архитектура](https://github.com/NikitaFoxze/Offensive-Core/wiki/Архитектура)
 - [Сервер open.mp](https://github.com/NikitaFoxze/Offensive-Core/wiki/Сервер-open.mp)
 
-# Зависимости
+# ♻️ Зависимости
 Плагины:
 - [sscanf v2.13.8](https://github.com/Y-Less/sscanf)
 - [streamer v2.9.6](https://github.com/samp-incognito/samp-streamer-plugin)
