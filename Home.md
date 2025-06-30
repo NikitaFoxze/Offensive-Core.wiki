@@ -18,6 +18,27 @@
 - [Архитектура](https://github.com/NikitaFoxze/Offensive-Core/wiki/Архитектура)
 - [Сервер open.mp](https://github.com/NikitaFoxze/Offensive-Core/wiki/Сервер-open.mp)
 
+# Зависимости
+Плагины:
+- [sscanf v2.13.8](https://github.com/Y-Less/sscanf)
+- [streamer v2.9.6](https://github.com/samp-incognito/samp-streamer-plugin)
+- [mysql vR1-4](https://github.com/pBlueG/SA-MP-MySQL)
+- [Pawn.CMD v3.4.0](https://github.com/katursis/Pawn.CMD)
+- [Pawn.RakNet v1.6.0](https://github.com/katursis/Pawn.RakNet)
+- [Pawn.Regex v1.2.3](https://github.com/katursis/Pawn.Regex)
+- [rustext v2.0.8](https://github.com/ziggi/rustext)
+- [FCNPC v2.0.10](https://github.com/ziggi/FCNPC) (для open.mp не нужен)
+- [CrashDetect v4.22](https://github.com/Zeex/samp-plugin-crashdetect)
+
+Файлы:
+- [weapon-config](https://github.com/oscar-broman/samp-weapon-config)
+- [nex-ac v1.9.64](https://github.com/NexiusTailer/Nex-AC)
+- [foreach v2.2.6](https://github.com/Open-GTO/foreach)
+- [mdialog v1.4.3](https://github.com/Open-GTO/mdialog)
+- [cinterface v1.0.0](https://github.com/NikitaFoxze/cinterface)
+- [StreamerFunctions](https://github.com/AbyssMorgan/SAMP/blob/main/Libs/StreamerFunction/StreamerFunction.inc)
+- [progress2](https://github.com/Southclaws/progress2)
+
 # ⚙️Ядро
 - [database](https://github.com/NikitaFoxze/Offensive-Core/wiki/Режимы)
 - [configs](https://github.com/NikitaFoxze/Offensive-Core/wiki/Режимы)
