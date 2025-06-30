@@ -24,7 +24,7 @@
 Плагины:
 - [sscanf v2.13.8](https://github.com/Y-Less/sscanf)
 - [streamer v2.9.6](https://github.com/samp-incognito/samp-streamer-plugin)
-- [mysql vR1-4](https://github.com/pBlueG/SA-MP-MySQL)
+- [MySQL vR41-4](https://github.com/pBlueG/SA-MP-MySQL)
 - [Pawn.CMD v3.4.0-omp](https://github.com/katursis/Pawn.CMD)
 - [Pawn.RakNet v1.6.0-omp](https://github.com/katursis/Pawn.RakNet)
 - [Pawn.Regex v1.2.3-omp](https://github.com/katursis/Pawn.Regex)
