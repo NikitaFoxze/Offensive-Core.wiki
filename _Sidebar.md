@@ -3,6 +3,7 @@
   * [Open Server Panel](https://github.com/NikitaFoxze/Offensive-Core/wiki/Open-Server-Panel-и-настройка-БД)
   * [Справка](https://github.com/NikitaFoxze/Offensive-Core/wiki#-справка)
   * [Зависимости](https://github.com/NikitaFoxze/Offensive-Core/wiki#-зависимости)
+* [Советы](https://github.com/NikitaFoxze/Offensive-Core/wiki/Советы)
 * [Архитектура](https://github.com/NikitaFoxze/Offensive-Core/wiki/Архитектура)
 * [Режимы](https://github.com/NikitaFoxze/Offensive-Core/wiki/Режимы)
 * [Функции](https://github.com/NikitaFoxze/Offensive-Core/wiki/Функции)
