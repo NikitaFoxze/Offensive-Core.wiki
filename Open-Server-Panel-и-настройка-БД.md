@@ -1,3 +1,5 @@
+[Home](Home) ▸ **Open Server Panel и настройка БД**
+
 # Зачем Open Server Panel?
 [Open Server Panel](https://ospanel.io/) - это портативная программная среда, созданная специально для веб-разработчиков с учётом их рекомендаций и пожеланий.
 
