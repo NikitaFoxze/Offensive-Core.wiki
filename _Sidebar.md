@@ -6,6 +6,8 @@
 * [Советы](https://github.com/NikitaFoxze/Offensive-Core/wiki/Советы)
 * [Архитектура](https://github.com/NikitaFoxze/Offensive-Core/wiki/Архитектура)
 * [Режимы](https://github.com/NikitaFoxze/Offensive-Core/wiki/Режимы)
+  * [Режим TDM](https://github.com/NikitaFoxze/Offensive-Core/wiki/Режим-TDM)
+  * [Режим Room](https://github.com/NikitaFoxze/Offensive-Core/wiki/Режим-TDM)
 * [Функции](https://github.com/NikitaFoxze/Offensive-Core/wiki/Функции)
   * [Ядро](https://github.com/NikitaFoxze/Offensive-Core/wiki/Функции-ядра)
   * [Админ](https://github.com/NikitaFoxze/Offensive-Core/wiki/Функции-админа)
