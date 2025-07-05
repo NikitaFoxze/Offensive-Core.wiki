@@ -30,6 +30,6 @@ TDM_SetSpawnCapturePoint(sessionid, 0, 2, -359.1111, 1509.3750, 75.5625); // 3 �
 ```Pawn
 TDM_CreateAEOtherPickup(sessionid, 0, "{0fd1d1}Парашют", 1310, 1, 0, 258.3467, 2514.7004, 86.5239, -1, -1);
 ```
-
+____
 > [!NOTE]
 > Весь функционал можно посмотреть в `location_main.pwn`, а в самих локациях, как использовать.
